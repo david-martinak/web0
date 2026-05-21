@@ -1,0 +1,44 @@
+/* CSS Document */
+
+body{
+background-color: #b4654a;
+}
+
+header{
+background-color: #77b28c;
+text-align: center;
+}
+
+nav{
+background-color: #c2c5bb;
+color: #058c42;
+}
+
+nav ol{
+list-style-type: none;
+margin: 0px;
+padding:0px;
+}
+
+nav li{
+display:inline-block;
+}
+
+nav a{
+text-decoration: none;
+color: #b4654a;
+display:block;
+padding:10px;
+}
+
+nav a:hover{
+background-color:#b4654a;
+color:  #c2c5bb;
+}
+
+main{
+background-color: #b4654a;
+color: #c2c5bb;
+padding:5px;
+box-sizing: border-box;
+}
